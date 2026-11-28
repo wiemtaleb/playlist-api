@@ -2,7 +2,7 @@
 
 API REST de gestion de playlists musicales : Java 17, Spring Boot 4, PostgreSQL.
 
-- Frontend : [URL du repo playlist-ui]
+- Frontend : https://github.com/wiemtaleb/playlist-ui
 - Application en ligne : [URL, à ajouter après déploiement]
 - Documentation interactive (Swagger) : `http://localhost:8080/swagger-ui.html`
 
